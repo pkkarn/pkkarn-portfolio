@@ -92,7 +92,7 @@ const Hero = () => {
           marginBottom: 16
         }}
       >
-        Prashant Kumar
+        PK Karn
       </h1>
 
       <div

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Terminal, Menu, X } from 'lucide-react';
 import MagneticButton from './MagneticButton';
+import DeveloperIcon from './DeveloperIcon';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -88,23 +89,10 @@ const Navbar = () => {
           color: '#ffffff'
         }}
       >
-        <div
-          style={{
-            width: 28,
-            height: 28,
-            borderRadius: '50%',
-            background: 'linear-gradient(135deg, var(--color-primary), var(--color-secondary))',
-            display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'center',
-            fontSize: 11,
-            fontWeight: 800,
-            color: '#050508'
-          }}
-        >
-          PK
-        </div>
-        <span style={{ fontSize: '14px' }}>Prashant Kumar</span>
+        <DeveloperIcon size={24} />
+        <span style={{ fontSize: '14px', fontWeight: 600, letterSpacing: '0.02em', background: 'linear-gradient(90deg, #00f0ff, #b500ff)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+          PK Karn
+        </span>
       </a>
 
       {/* Nav Actions (Desktop + Mobile Hamburger Wrapper) */}

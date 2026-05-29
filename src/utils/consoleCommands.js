@@ -35,7 +35,7 @@ export const processCommand = (input) => {
     case COMMANDS.ABOUT:
       return [
         { text: 'EXECUTING ABOUT_MODULE...', type: 'system' },
-        { text: 'Name: Prashant Kumar', type: 'output' },
+        { text: 'Name: PK Karn (Prashant Kumar)', type: 'output' },
         { text: 'Role: Full-Stack Developer & Systems Architect', type: 'output' },
         { text: 'Experience: 5+ Years (Specializing in Distributed Systems & AI Integrations)', type: 'output' },
         { text: '-------------------------------------------', type: 'system' },
